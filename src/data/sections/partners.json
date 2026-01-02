@@ -1,0 +1,52 @@
+{
+    "items": [
+        {
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg",
+            "alt": "Laravel"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+            "alt": "Flutter"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+            "alt": "JavaScript"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+            "alt": "Next.js"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+            "alt": "Python"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+            "alt": "MySQL"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+            "alt": "PostgreSQL"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+            "alt": "React"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+            "alt": "PHP"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg",
+            "alt": "Dart"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg",
+            "alt": "Bootstrap"
+        },
+        {
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+            "alt": "Git"
+        }
+    ]
+}

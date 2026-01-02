@@ -1,0 +1,91 @@
+PROMPT UNTUK SORA - ILLUSTRASI PROJECT PORTFOLIO
+Copy paste setiap prompt ke Sora untuk generate ilustrasi project
+
+================================================================================
+PROJECT 1: Sistem Informasi Kotak Surat Elektronik (KSE)
+================================================================================
+Create a modern web application dashboard illustration showing an email/complaint management system interface. Features: clean admin panel with complaint ticket cards, status badges (pending, in progress, resolved), user role icons (admin, auditor, auditee), modern blue and white color scheme, professional UI/UX design style, dashboard with charts and data tables, suitable for portfolio thumbnail - minimalist and clean design
+
+================================================================================
+PROJECT 2: Sistem Informasi Center View Dinkes Provinsi Jatim
+================================================================================
+Create a healthcare data visualization dashboard illustration showing hospital/health facility reporting system. Features: map of East Java province with health facility markers, data charts and graphs, performance optimization indicators, clean medical/healthcare themed UI, blue and green color palette, professional government system style, suitable for portfolio thumbnail - modern dashboard design
+
+================================================================================
+PROJECT 3: Sistem Skrining Mandiri TBC
+================================================================================
+Create a healthcare mobile/web application illustration for tuberculosis self-screening system. Features: medical form interface, health questionnaire, risk assessment dashboard, medical/healthcare theme with clean design, green and white color scheme, user-friendly interface, professional medical app style, suitable for portfolio thumbnail - healthcare digital solution
+
+================================================================================
+PROJECT 4: Aplikasi Android Doltinuku Marketplace
+================================================================================
+Create a modern mobile e-commerce marketplace app illustration showing an Android application. Features: product listing grid, shopping cart icon, payment gateway integration, marketplace UI with products, orange and white color scheme, mobile app interface design, Indonesian marketplace theme, modern e-commerce style, suitable for portfolio thumbnail - mobile app design
+
+================================================================================
+PROJECT 5: Sistem Prediksi Produk Fuzzy Mamdani
+================================================================================
+Create an AI/machine learning system illustration showing fuzzy logic prediction interface. Features: mathematical algorithm visualization, prediction charts and graphs, AI/ML themed design, blue and purple gradient color scheme, data science dashboard, algorithm flow diagram, modern tech illustration, suitable for portfolio thumbnail - AI/ML concept design
+
+================================================================================
+PROJECT 6: Sistem Kalkulasi Harga Produksi (Rebuild)
+================================================================================
+Create a manufacturing/production cost calculation system illustration. Features: calculator interface, cost breakdown charts, production process flow, manufacturing themed design, industrial blue and gray color scheme, business dashboard style, financial calculation UI, suitable for portfolio thumbnail - enterprise system design
+
+================================================================================
+PROJECT 7: Sistem Penjadwalan Produksi PPIC (MRP)
+================================================================================
+Create a Material Requirement Planning (MRP) system illustration showing production scheduling dashboard. Features: Gantt chart visualization, production timeline, factory/manufacturing icons, schedule calendar interface, industrial theme with blue and orange colors, planning and logistics style, suitable for portfolio thumbnail - production planning dashboard
+
+================================================================================
+PROJECT 8: Sistem Slip Gaji Karyawan
+================================================================================
+Create a payroll/payslip generation system illustration. Features: PDF document icon, encrypted file symbols, salary slip interface, financial/payroll themed design, professional blue and white color scheme, document management UI, secure payment system style, suitable for portfolio thumbnail - HR/finance system design
+
+================================================================================
+PROJECT 9: eForm Guest Card
+================================================================================
+Create a guest registration/form system illustration showing online visitor management. Features: digital form interface, visitor card design, safety induction video icon, approval workflow diagram, modern form UI design, green and blue color scheme, corporate visitor management style, suitable for portfolio thumbnail - digital form system
+
+================================================================================
+PROJECT 10: Sistem Quality Sample Trial
+================================================================================
+Create a quality control/quality assurance system illustration. Features: quality check interface, material sampling forms, quality dashboard with metrics, QC inspection theme, industrial quality control design, blue and yellow color scheme, professional quality management style, suitable for portfolio thumbnail - quality control system
+
+================================================================================
+PROJECT 11: Sistem ETask Pelaporan Problem Global
+================================================================================
+Create an issue tracking/ticket management system illustration. Features: problem reporting interface, ticket cards with status, multi-department workflow, IT support/service desk theme, modern ticketing system design, red/orange and blue color scheme, helpdesk dashboard style, suitable for portfolio thumbnail - issue tracking system
+
+================================================================================
+PROJECT 12: Survey Analytics Platform
+================================================================================
+Create a modern analytics dashboard illustration for survey data platform. Features: data visualization charts, analytics graphs, survey statistics dashboard, international platform theme, modern analytics UI design, purple and blue gradient color scheme, professional data analytics style, suitable for portfolio thumbnail - analytics dashboard design
+
+================================================================================
+PROJECT 13: Program Management Task Prepress
+================================================================================
+Create a task management/workflow system illustration for prepress operations. Features: task board with cards, workflow arrows, prepress printing icons, timeline tracking interface, printing/manufacturing theme, orange and blue color scheme, Kanban board style, suitable for portfolio thumbnail - task management system
+
+================================================================================
+PROJECT 14: Digitalisasi Form Pengajuan Izin Karyawan
+================================================================================
+Create an HR management system illustration for employee leave request. Features: digital leave form interface, calendar with leave dates, approval workflow, HR management dashboard, corporate HR theme, professional blue and green color scheme, modern HR system style, suitable for portfolio thumbnail - HR management system
+
+================================================================================
+PROJECT 15: Program Management & Monitoring Development Product
+================================================================================
+Create a product development monitoring system illustration. Features: development timeline, progress tracking dashboard, QA testing interface, product development stages, R&D/research theme, tech development design, blue and purple color scheme, modern project management style, suitable for portfolio thumbnail - product development system
+
+================================================================================
+PROJECT 16: Form Laporan QC Inline
+================================================================================
+Create a mobile quality control reporting system illustration. Features: mobile device with QC form, production line quality check, inline inspection interface, factory quality control theme, mobile-responsive design, green and blue color scheme, industrial QC app style, suitable for portfolio thumbnail - mobile QC system
+
+================================================================================
+CATATAN PENTING:
+- Semua ilustrasi harus dalam format landscape/square untuk thumbnail (1:1 atau 16:9)
+- Style: Modern, clean, professional, tech-focused
+- Color scheme: Konsisten dengan tema masing-masing project
+- Ukuran: Minimum 800x800px atau 1200x800px untuk thumbnail
+- Format: PNG atau JPG dengan background atau transparent
+

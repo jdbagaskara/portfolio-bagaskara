@@ -1,0 +1,48 @@
+{
+    "col1": {
+        "title": "Education",
+        "items": [
+            {
+                "title": "Universitas 17 Agustus 1945 Surabaya",
+                "subtitle": "Sarjana Komputer (S.Kom)",
+                "date": "Aug 2019 - Feb 2023",
+                "text": "Bachelor's Degree in Informatics Engineering (Teknik Informatika) with GPA 3.55/4.0 (Cum Laude)"
+            },
+            {
+                "title": "SMK Maskumambang 1 Dukun Gresik",
+                "subtitle": "Teknik Komputer dan Jaringan",
+                "date": "May 2016 - May 2019",
+                "text": "Vocational High School in Computer Network Engineering. Achievement: 3rd Place in Web Design Competition Se-Jawa Bali - HIMASI UNAIR 2018"
+            }
+        ]
+    },
+    "col2": {
+        "title": "Work History",
+        "items": [
+            {
+                "title": "PT. Krisanthium Offset Printing",
+                "subtitle": "IT Staff Programmer",
+                "date": "Mar 2023 - Present",
+                "text": "Developed production systems including Price Calculation System, Production Planning & Scheduling (MRP), and other manufacturing support systems. Also responsible for hardware and network troubleshooting as backup IT support."
+            },
+            {
+                "title": "Dinas Kesehatan Provinsi Jawa Timur",
+                "subtitle": "IT Developer - Internship",
+                "date": "Feb 2022 - Apr 2022",
+                "text": "Rebuilt main website from CodeIgniter to Laravel framework. Developed E-Tibi Self-Screening Information System for Tuberculosis detection, which received recognition and is still actively used since 2022."
+            },
+            {
+                "title": "Freelance Programmer",
+                "subtitle": "Full-Stack Developer",
+                "date": "Jan 2023 - Present",
+                "text": "Working on various freelance projects including Electronic Mailbox System (UNTAG Surabaya), Product Stock Prediction using Fuzzy Mamdani, Android Online Shop, Python Rice Pest Detection, and other custom software solutions."
+            },
+            {
+                "title": "Start Up Mastah",
+                "subtitle": "Blog Creator",
+                "date": "Apr 2021 - Jan 2022",
+                "text": "Created email accounts and blog content for further processing by other departments."
+            }
+        ]
+    }
+}

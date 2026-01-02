@@ -1,0 +1,53 @@
+{
+    "title": "Contact information",
+    "items": [
+        {
+            "info": [
+                {
+                    "label": "Country",
+                    "value": "Indonesia"
+                },
+                {
+                    "label": "City",
+                    "value": "Gresik, East Java"
+                },
+                {
+                    "label": "Location",
+                    "value": "Surabaya Area"
+                }
+            ]
+        },
+        {
+            "info": [
+                {
+                    "label": "Email",
+                    "value": "roberto.bagas7@gmail.com"
+                },
+                {
+                    "label": "Phone",
+                    "value": "+62 859 1757 56451"
+                },
+                {
+                    "label": "Available",
+                    "value": "For freelance projects"
+                }
+            ]
+        },
+        {
+            "info": [
+                {
+                    "label": "Work Status",
+                    "value": "Full-time employed"
+                },
+                {
+                    "label": "Freelance",
+                    "value": "Available"
+                },
+                {
+                    "label": "Response Time",
+                    "value": "Within 24 hours"
+                }
+            ]
+        }
+    ]
+}

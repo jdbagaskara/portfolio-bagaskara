@@ -1,0 +1,22 @@
+{
+    "bg_image": "/img/img.png",
+    "title": "Building Digital Solutions <br/>with Code & Creativity",
+    "subtitle": {
+        "start": "&lt;<i>code</i>&gt; I develop ",
+        "rotates": [
+            "web applications.",
+            "mobile apps.",
+            "restful APIs.",
+            "scalable systems."
+        ],
+        "end": "&lt;/<i>code</i>&gt;"
+    },
+    "button": {
+        "link": "/projects-2",
+        "label": "View My Work"
+    },
+    "photo": {
+        "url": "img/bagas.png",
+        "alt": "Jalu Dwi Bagaskara"
+    }
+}

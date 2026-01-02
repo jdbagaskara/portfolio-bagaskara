@@ -1,0 +1,24 @@
+{
+    "items": [
+        {
+            "label": "Years Experience",
+            "value": "2",
+            "valueAfter": "+"
+        },
+        {
+            "label": "Completed Projects",
+            "value": "11",
+            "valueAfter": "+"
+        },
+        {
+            "label": "Technologies",
+            "value": "10",
+            "valueAfter": "+"
+        },
+        {
+            "label": "Professional Experience",
+            "value": "5",
+            "valueAfter": "+"
+        }
+    ]
+}

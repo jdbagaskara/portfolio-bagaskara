@@ -1,0 +1,45 @@
+{
+    "title": "My Services",
+    "items": [
+        {
+            "title": "Web Development",
+            "text": "Building scalable and robust web applications using Laravel, JavaScript, and modern frameworks. From backend APIs to responsive frontend interfaces, delivering end-to-end web solutions.",
+            "button": {
+                "link": "/contact",
+                "label": "Get in touch"
+            }
+        },
+        {
+            "title": "Mobile App Development",
+            "text": "Developing cross-platform mobile applications using Flutter framework. Creating intuitive user experiences for both Android and iOS platforms with integrated payment gateways and APIs.",
+            "button": {
+                "link": "/contact",
+                "label": "Get in touch"
+            }
+        },
+        {
+            "title": "API Development",
+            "text": "Designing and implementing RESTful APIs for seamless integration between frontend and backend systems. Focus on security, performance, and scalability for enterprise-level applications.",
+            "button": {
+                "link": "/contact",
+                "label": "Get in touch"
+            }
+        },
+        {
+            "title": "Database Design",
+            "text": "Designing optimized database schemas and managing data with MySQL, PostgreSQL, and Oracle. Implementing efficient queries and ensuring data integrity across applications.",
+            "button": {
+                "link": "/contact",
+                "label": "Get in touch"
+            }
+        },
+        {
+            "title": "System Optimization",
+            "text": "Improving application performance through code refactoring, query optimization, and system architecture enhancement. Ensuring smooth operation under high load conditions.",
+            "button": {
+                "link": "/contact",
+                "label": "Get in touch"
+            }
+        }
+    ]
+}

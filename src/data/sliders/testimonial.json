@@ -1,0 +1,47 @@
+{
+    "title": "Technologies & Frameworks",
+    "items": [
+        {
+            "name": "Laravel",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg",
+            "role": "PHP Framework",
+            "text": "Powerful PHP framework for building robust web applications and RESTful APIs with elegant syntax and comprehensive ecosystem.",
+            "rating": 5
+        },
+        {
+            "name": "Flutter",
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+            "role": "Mobile Framework",
+            "text": "Cross-platform mobile development framework using Dart language, enabling fast development of beautiful native apps.",
+            "rating": 5
+        },
+        {
+            "name": "JavaScript",
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+            "role": "Programming Language",
+            "text": "Versatile programming language for web development, enabling interactive user interfaces and server-side applications.",
+            "rating": 5
+        },
+        {
+            "name": "Next.js",
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+            "role": "React Framework",
+            "text": "Production-ready React framework with server-side rendering, static site generation, and optimized performance.",
+            "rating": 5
+        },
+        {
+            "name": "Python",
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+            "role": "Programming Language",
+            "text": "High-level programming language for data analysis, AI/ML algorithms, and rapid application development.",
+            "rating": 5
+        },
+        {
+            "name": "MySQL",
+            "image": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+            "role": "Database",
+            "text": "Reliable relational database management system for storing and managing application data efficiently.",
+            "rating": 5
+        }
+    ]
+}
